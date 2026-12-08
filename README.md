@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**vinushiya07/vinushiya07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vinushiya! 👋
 
-Here are some ideas to get you started:
+🎓 M.Sc. Computer Science (Integrated) student specializing in Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer and Data Analyst.
+
+### About Me
+- 🌱 Currently learning Python, SQL and Web Development.
+- 🔭 Interested in Software Development and Data Analytics.
+- 🎯 Building practical projects to improve my technical skills.
+- 📍 Tamil Nadu, India.
+
+### Technical Skills
+- Programming: Python, Java, R
+- Database: MySQL
+- Web: HTML, CSS, JavaScript
+- Tools: Git, GitHub, VS Code
+
+### Projects
+**Crime Reporting Management System**
+- Web-based crime complaint registration and management system.
+- Technologies: HTML, CSS, JavaScript, PHP, MySQL.
+
+### Connect with Me
+- LinkedIn: https://www.linkedin.com/in/vinushiya-sundar-997b22311
+- GitHub: https://github.com/vinushiya07
